@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sound Puzzle Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Sound Puzzle Game</h1>
+        
+        <div class="game-info">
+            <div>
+                <div class="info-item">MOVES</div>
+                <div id="move-count" class="info-value">0</div>
+            </div>
+            <div>
+                <div class="info-item">TIME</div>
+                <div id="timer" class="info-value">00:00</div>
+            </div>
+        </div>
+        
+        <div class="difficulty">
+            <button class="diff-btn active" data-difficulty="easy">Easy</button>
+            <button class="diff-btn" data-difficulty="medium">Medium</button>
+            <button class="diff-btn" data-difficulty="hard">Hard</button>
+        </div>
+        
+        <div class="puzzle-container">
+            <div class="puzzle-grid" id="puzzle-grid"></div>
+            <div class="win-message" id="win-message">
+                <div>Congratulations!</div>
+                <div>You Solved It!</div>
+                <button id="play-again">Play Again</button>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="shuffle-btn">Shuffle</button>
+            <button id="solve-btn">Hint</button>
+            <button id="reset-btn">Reset</button>
+        </div>
+        
+        <div class="sound-controls">
+            <button id="music-btn" class="sound-btn">🔈 Music Off</button>
+            <button id="sfx-btn" class="sound-btn">🔊 SFX On</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
